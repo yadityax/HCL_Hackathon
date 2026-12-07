@@ -1,0 +1,48 @@
+# Start everything:   docker compose up --build -d
+# Frontend:           http://localhost:8503   (FRONTEND_PORT to change)
+# Backend / Swagger:  http://localhost:8001/docs (BACKEND_PORT to change)
+# Stop:               docker compose down
+# Data:               ./docker-data/ on your laptop (app.db = users, chat history; open it in DB Browser)
+#
+# Host ports default to 8001 / 8503 so they do not clash with a local dev setup on 8000 / 8501.
+name: policy-compliance-assistant
+
+services:
+  backend:
+    build: .
+    image: policy-compliance-assistant:latest
+    env_file: .env                     # API keys, model names, auditor code
+    environment:
+      CHROMA_DIR: /app/runtime/chroma_db
+      SQLITE_PATH: /app/runtime/app.db
+      UPLOAD_DIR: /app/runtime/uploads
+    # Index the sample policies (already-indexed files are skipped), then serve the API.
+    command: >
+      sh -c "python -m backend.services.ingestion_service --seed &&
+             uvicorn backend.main:app --host 0.0.0.0 --port 8000"
+    volumes:
+      - ./docker-data:/app/runtime   # bind mount: the container's SQLite DB and index are visible on the host
+    ports:
+      - "${BACKEND_PORT:-8001}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health', timeout=5)"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 300s             # first start indexes ~850 chunks on CPU
+    restart: unless-stopped
+
+  frontend:
+    image: policy-compliance-assistant:latest
+    environment:
+      BACKEND_URL: http://backend:8000 # service name on the compose network
+    command: >
+      streamlit run frontend/app.py
+      --server.address 0.0.0.0 --server.port 8501
+      --server.headless true --browser.gatherUsageStats false
+    ports:
+      - "${FRONTEND_PORT:-8503}:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped

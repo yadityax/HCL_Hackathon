@@ -1,0 +1,76 @@
+[
+  {
+    "filename": "synthetic/travel_expense_policy_v1.pdf",
+    "title": "Travel and Expense Policy",
+    "policy_family": "travel_expense",
+    "version": "1.0",
+    "effective_date": "2023-04-01",
+    "status": "superseded",
+    "access_level": "public",
+    "source": "synthetic"
+  },
+  {
+    "filename": "synthetic/travel_expense_policy_v2.docx",
+    "title": "Travel and Expense Policy",
+    "policy_family": "travel_expense",
+    "version": "2.0",
+    "effective_date": "2025-01-01",
+    "status": "approved",
+    "access_level": "public",
+    "source": "synthetic"
+  },
+  {
+    "filename": "synthetic/leave_policy_v3.1.txt",
+    "title": "Leave Policy",
+    "policy_family": "leave",
+    "version": "3.1",
+    "effective_date": "2024-07-01",
+    "status": "approved",
+    "access_level": "public",
+    "source": "synthetic"
+  },
+  {
+    "filename": "synthetic/disciplinary_investigation_sop.pdf",
+    "title": "Disciplinary Investigation SOP",
+    "policy_family": "disciplinary",
+    "version": "1.2",
+    "effective_date": "2024-03-15",
+    "status": "approved",
+    "access_level": "restricted",
+    "source": "synthetic"
+  },
+  {
+    "filename": "synthetic/remote_work_guidelines.docx",
+    "title": "Remote Work Guidelines",
+    "policy_family": "remote_work",
+    "version": "unknown",
+    "effective_date": "unknown",
+    "status": "unknown",
+    "access_level": "public",
+    "source": "synthetic"
+  },
+  {
+    "filename": "public/dol_fmla_employer_guide.pdf",
+    "title": "The Employer's Guide to the Family and Medical Leave Act",
+    "policy_family": "fmla_us",
+    "version": "unknown",
+    "effective_date": "unknown",
+    "status": "approved",
+    "access_level": "public",
+    "source": "public",
+    "source_url": "https://www.govinfo.gov/content/pkg/GOVPUB-L-PURL-gpo84393/pdf/GOVPUB-L-PURL-gpo84393.pdf",
+    "license": "US Government work (public domain)"
+  },
+  {
+    "filename": "public/irs_p463.pdf",
+    "title": "IRS Publication 463 - Travel, Gift, and Car Expenses",
+    "policy_family": "irs_travel_tax",
+    "version": "2025",
+    "effective_date": "unknown",
+    "status": "approved",
+    "access_level": "public",
+    "source": "public",
+    "source_url": "https://www.irs.gov/pub/irs-pdf/p463.pdf",
+    "license": "US Government work (public domain)"
+  }
+]

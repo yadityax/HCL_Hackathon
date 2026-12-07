@@ -1,0 +1,22 @@
+# secrets: passed at runtime via env_file, never baked into the image
+.env
+.env.*
+!.env.example
+
+# local runtime data (the container keeps its own in a volume)
+data/chroma_db
+data/sqlite
+data/uploads
+
+# local tooling / caches
+.venv
+.git
+.pytest_cache
+**/__pycache__
+**/*.pyc
+.DS_Store
+*.log
+tests
+
+# Docker runtime data (bind mount)
+docker-data/

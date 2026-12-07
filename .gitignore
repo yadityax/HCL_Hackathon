@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Env
+.venv/
+venv/
+.env
+
+# Runtime data (keep folders via .gitkeep)
+data/uploads/*
+data/chroma_db/*
+data/sqlite/*
+!data/**/.gitkeep
+
+# OS
+.DS_Store
+
+# Docker runtime data (bind mount)
+docker-data/

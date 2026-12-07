@@ -1,0 +1,29 @@
+SYNTHETIC DOCUMENT - created for the HCLTech hackathon. Nimbus Retail Pvt Ltd is a fictional company.
+
+NIMBUS RETAIL - LEAVE POLICY
+Version: 3.1
+Effective Date: 01 July 2024
+Status: Approved
+Policy Owner: Human Resources
+
+Section 1: Purpose
+1.1 This policy sets out the types of leave available to employees and the process for requesting leave.
+
+Section 2: Annual Leave
+2.1 Full-time employees are entitled to 18 days of paid annual leave per calendar year.
+2.2 Annual leave accrues at 1.5 days per completed month of service.
+2.3 A maximum of 10 unused annual leave days may be carried forward to the next calendar year.
+
+Section 3: Sick Leave
+3.1 Employees are entitled to 12 days of paid sick leave per calendar year.
+3.2 A medical certificate is required for sick leave longer than 2 consecutive days.
+3.3 Unused sick leave cannot be carried forward or encashed.
+
+Section 4: Parental Leave
+4.1 Birthing parents are entitled to 26 weeks of paid maternity leave.
+4.2 Non-birthing parents are entitled to 10 working days of paid paternity leave, to be taken within 3 months of the child's birth or adoption.
+
+Section 5: Requesting Leave
+5.1 Planned leave must be requested in the HR portal at least 7 days in advance.
+5.2 Leave requests are approved by the reporting manager.
+5.3 Unplanned leave must be reported to the reporting manager before 10:00 AM on the day of absence.

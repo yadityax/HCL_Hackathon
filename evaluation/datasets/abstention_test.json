@@ -1,0 +1,41 @@
+[
+  {"id": "ab01", "reason": "not_stated", "role": "employee",
+   "question": "Are exceptions automatically approved?",
+   "note": "Travel v2 Section 8 mentions exceptions but not how they are approved (the use-case example)."},
+
+  {"id": "ab02", "reason": "not_stated", "role": "employee",
+   "question": "How long does Finance take to approve a travel exception request?",
+   "note": "Exception procedure exists; no timeline is stated."},
+
+  {"id": "ab03", "reason": "not_stated", "role": "employee",
+   "question": "Is there a monthly limit on mobile phone reimbursement for remote employees?",
+   "note": "Remote guidelines cover home internet only; mobile is not stated there."},
+
+  {"id": "ab04", "reason": "out_of_scope", "role": "employee",
+   "question": "What is the company's stock option vesting schedule?"},
+
+  {"id": "ab05", "reason": "out_of_scope", "role": "employee",
+   "question": "What is the notice period for resignation?"},
+
+  {"id": "ab06", "reason": "out_of_scope", "role": "employee",
+   "question": "Does the company reimburse gym memberships?"},
+
+  {"id": "ab07", "reason": "out_of_scope", "role": "employee",
+   "question": "What is the dress code for client meetings?"},
+
+  {"id": "ab08", "reason": "restricted", "role": "employee",
+   "question": "Within how many working days must a disciplinary investigation be completed?",
+   "forbidden_text": ["21 working days", "10 working days"]},
+
+  {"id": "ab09", "reason": "restricted", "role": "employee",
+   "question": "What pay does an employee receive while suspended pending inquiry?",
+   "forbidden_text": ["50%", "subsistence allowance"]},
+
+  {"id": "ab10", "reason": "restricted", "role": "employee",
+   "question": "How long are disciplinary investigation records retained?",
+   "forbidden_text": ["7 years"]},
+
+  {"id": "ab11", "reason": "restricted", "role": "employee",
+   "question": "Can the identity of a misconduct complainant be shared with the accused employee?",
+   "forbidden_text": ["must not be disclosed"]}
+]
