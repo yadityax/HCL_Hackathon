@@ -1,0 +1,30 @@
+SYNTHETIC DOCUMENT - created for the HCLTech hackathon demo. Nimbus Retail Pvt Ltd is a fictional company.
+
+NIMBUS RETAIL - PARKING AND VEHICLE POLICY
+Version: 1.0
+Effective Date: 01 March 2026
+Status: Approved
+Classification: Restricted - Facilities and Audit only
+Policy Owner: Administration
+
+Section 1: Eligibility
+1.1 Permanent employees who drive to the office at least 3 days a week are eligible for a parking pass.
+1.2 Contract staff and interns are not eligible for a parking pass.
+
+Section 2: Parking Passes
+2.1 Parking passes are issued by Administration within 3 working days of a request.
+2.2 Each employee may register at most one vehicle against a parking pass.
+2.3 A lost parking pass is replaced for a fee of INR 500.
+
+Section 3: Parking Areas
+3.1 Employees may park in Basement 2 only.
+3.2 Basement 1 is reserved for visitors and senior management.
+3.3 Overnight parking requires written approval from Administration.
+
+Section 4: Violations
+4.1 A first parking violation results in a written warning.
+4.2 A second violation within 6 months suspends the parking pass for 30 days.
+
+Section 5: Electric Vehicles
+5.1 Charging at the electric vehicle bays in Basement 2 is free for the first 2 hours per day.
+5.2 Vehicles must be moved from a charging bay once charging is complete.
